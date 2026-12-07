@@ -1,0 +1,5 @@
+interface:
+  display_name: "小型增量开发"
+  short_description: "为成熟项目的小改动证明问题、审批最小方案、实现验证并提交贡献"
+policy:
+  allow_implicit_invocation: false
